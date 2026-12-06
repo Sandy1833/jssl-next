@@ -2,12 +2,11 @@
 import { Fragment } from 'react';
 import Link from 'next/link';
 import { Facebook, Instagram, LinkedIn, XIcon } from '@/components/ui/Icons';
+import CurrentYear from '@/components/ui/CurrentYear';
 import { SITE, footerColumns, legalLinks } from '@/data/site';
 import './Footer.css';
 
 export default function Footer() {
-  const year = new Date().getFullYear();
-
   return (
     <footer className="site-footer">
       <div className="wrap fgrid">
@@ -45,7 +44,7 @@ export default function Footer() {
 
       <div className="wrap fbot">
         <p>
-          © {year} · {SITE.name} ALL RIGHTS RESERVED.{' '}
+          © <CurrentYear /> · {SITE.name} ALL RIGHTS RESERVED.{' '}
           {legalLinks.map((l, i) => (
             <Fragment key={l.label}>
               <Link href={l.href}>{l.label}</Link>
