@@ -1,0 +1,26 @@
+/* Scroll reveal. Hidden state only applies once JS adds .hm-ready to <html>. */
+.hm-rv {
+  transition:
+    opacity 0.9s cubic-bezier(0.22, 0.61, 0.36, 1) var(--d, 0s),
+    transform 0.9s cubic-bezier(0.22, 0.61, 0.36, 1) var(--d, 0s);
+}
+.hm-ready .hm-rv:not(.in) {
+  opacity: 0;
+  transform: translateY(28px);
+}
+.hm-ready .hm-rv.hm-l:not(.in) {
+  transform: translateX(-40px);
+}
+.hm-ready .hm-rv.hm-r:not(.in) {
+  transform: translateX(40px);
+}
+.hm-ready .hm-rv.hm-z:not(.in) {
+  transform: scale(0.94);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hm-ready .hm-rv:not(.in) {
+    opacity: 1;
+    transform: none;
+  }
+}

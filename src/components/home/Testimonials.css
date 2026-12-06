@@ -1,0 +1,125 @@
+.testi {
+  padding: 80px 20px 90px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  overflow: hidden;
+}
+.testi h3 {
+  font-size: clamp(18px, 1.8vw, 25px);
+  font-weight: 700;
+  letter-spacing: 2px;
+  color: #2b3a80;
+}
+.chev {
+  width: 48px;
+  height: 36px;
+  color: #8a8a8a;
+  display: grid;
+  place-items: center;
+  margin: 34px 0 36px;
+  transition:
+    color 0.2s,
+    transform 0.2s;
+}
+.chev:hover {
+  color: var(--blue);
+}
+.chev:first-of-type:hover {
+  transform: translateY(-3px);
+}
+.chev:last-of-type:hover {
+  transform: translateY(3px);
+}
+.chev svg {
+  width: 34px;
+  stroke-width: 1.5;
+}
+
+.stack {
+  position: relative;
+  width: min(1030px, 100%);
+  height: 260px;
+  margin-bottom: 60px;
+}
+.tc {
+  position: absolute;
+  inset: 0;
+  background: #e8edfd;
+  border-radius: 34px;
+  padding: 38px 8% 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  transform-origin: 50% 100%;
+  transition:
+    transform 0.7s cubic-bezier(0.22, 0.61, 0.36, 1),
+    background-color 0.7s,
+    opacity 0.5s;
+}
+.tc > * {
+  transition: opacity 0.45s 0.15s;
+}
+.tc[data-pos='0'] {
+  z-index: 3;
+  transform: none;
+}
+.tc[data-pos='1'] {
+  z-index: 2;
+  transform: translateY(26px) scale(0.915);
+  background: #d4e0f7;
+}
+.tc[data-pos='2'] {
+  z-index: 1;
+  transform: translateY(50px) scale(0.835);
+  background: #abc3ec;
+}
+.tc[data-pos='3'] {
+  z-index: 0;
+  transform: translateY(50px) scale(0.835);
+  background: #abc3ec;
+  opacity: 0;
+}
+.tc:not([data-pos='0']) > * {
+  opacity: 0;
+  transition-delay: 0s;
+}
+.tc.out {
+  z-index: 4;
+  transform: translateY(70px) scale(0.97);
+}
+.tc.top {
+  z-index: 4;
+}
+.tq {
+  font-size: clamp(18px, 1.45vw, 26px);
+  line-height: 1.25;
+  color: #666;
+}
+.dash {
+  border: 0;
+  border-top: 1px dashed #b0b0b0;
+  width: 56%;
+  margin: 16px 0;
+}
+.tc b {
+  font-size: clamp(15px, 1.55vw, 22px);
+  font-weight: 500;
+  color: #666;
+}
+.tc small {
+  font-size: clamp(13px, 1.4vw, 20px);
+  color: #666;
+  margin-top: 4px;
+}
+
+@media (max-width: 700px) {
+  .stack {
+    height: 340px;
+  }
+  .tc {
+    padding: 30px 6% 0;
+    border-radius: 24px;
+  }
+}
