@@ -1,0 +1,24 @@
+/* The header is positioned over the hero, so the hero reserves room for it with padding-top */
+.ab-hero {
+  position: relative;
+  min-height: min(700px, 90vh);
+  display: flex;
+  flex-direction: column;
+  padding-top: 90px;
+}
+.ab-hero::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.55), rgba(255, 255, 255, 0) 50%);
+}
+.ab-hero > * {
+  position: relative;
+}
+.ab-hero h1 {
+  margin-top: clamp(50px, 8vw, 110px);
+  font-size: clamp(32px, 3.9vw, 56px);
+  font-weight: 500;
+  line-height: 1.2;
+  color: #fff;
+}

@@ -1,0 +1,59 @@
+.ab-mv {
+  position: relative;
+  color: #fff;
+  padding: clamp(70px, 8vw, 115px) 0 clamp(80px, 9vw, 130px);
+  overflow: hidden;
+}
+.ab-mv .wrap {
+  position: relative;
+  z-index: 1;
+}
+.ab-sub {
+  margin-top: 8px;
+  font-size: 13px;
+  font-weight: 500;
+  letter-spacing: 1.2px;
+}
+.ab-mv-cards {
+  display: flex;
+  gap: 30px;
+  margin-top: 44px;
+  flex-wrap: wrap;
+}
+.ab-mv-card {
+  width: min(340px, 100%);
+  padding: 30px 28px 34px;
+  text-align: center;
+  border: 2px dashed rgba(255, 255, 255, 0.55);
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.04);
+  transition:
+    opacity 0.9s ease,
+    transform 0.5s cubic-bezier(0.22, 0.61, 0.36, 1),
+    background 0.4s,
+    border-color 0.4s;
+}
+/* red dashed variant (Vision card) */
+.ab-mv-card.rvm {
+  border-color: #f33535;
+}
+.ab-mv-card:hover {
+  transform: translateY(-8px);
+  background: rgba(255, 255, 255, 0.1);
+}
+.ab-mv-card .vm-icon {
+  width: 25%;
+}
+.ab-mv-card h3 {
+  margin-top: 6px;
+  font-size: 22px;
+  font-weight: 500;
+  letter-spacing: 1px;
+}
+.ab-mv-card p {
+  margin-top: 10px;
+  font-size: 15px;
+  line-height: 1.55;
+  font-weight: 400;
+  color: #e6ebff;
+}

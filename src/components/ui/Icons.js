@@ -73,3 +73,9 @@ export const XIcon = () => (
     <path d="M5 5l14 14M19 5L5 19" />
   </Svg>
 );
+
+export const Download = () => (
+  <Svg>
+    <path d="M12 4v16M5 13l7 7 7-7M3 24h18" />
+  </Svg>
+);

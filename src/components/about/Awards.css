@@ -1,0 +1,88 @@
+.ab-awards {
+  position: relative;
+  color: #fff;
+  padding: clamp(70px, 8vw, 105px) 0 clamp(80px, 9vw, 120px);
+  overflow: hidden;
+  background:
+    radial-gradient(circle at 75% 20%, rgba(46, 70, 181, 0.55), transparent 55%),
+    linear-gradient(180deg, rgba(14, 26, 88, 0.85), rgba(26, 47, 148, 0.55)),
+    url('/images/about/award-banner.jpg') center / cover no-repeat;
+}
+.ab-awards .wrap {
+  position: relative;
+  z-index: 1;
+}
+.aw-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: clamp(24px, 5vw, 70px);
+  margin-top: 56px;
+}
+.aw-card {
+  position: relative;
+  min-height: 200px;
+  padding: 18px 24px 22px;
+  border-radius: 8px;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  background:
+    linear-gradient(135deg, rgba(80, 118, 255, 0.85), rgba(40, 70, 200, 0.3)),
+    url('/images/about/trophy-picture.jpg') center / cover no-repeat;
+  transition:
+    opacity 0.9s ease,
+    transform 0.5s cubic-bezier(0.22, 0.61, 0.36, 1),
+    box-shadow 0.5s;
+}
+.aw-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.3);
+}
+.aw-card b {
+  display: block;
+  font-size: clamp(44px, 4.2vw, 60px);
+  font-weight: 500;
+  line-height: 1.1;
+}
+.aw-card h4 {
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 1.25;
+  margin-top: 6px;
+}
+.aw-card small {
+  display: block;
+  margin-top: 8px;
+  font-size: 10px;
+  font-style: italic;
+  opacity: 0.75;
+}
+.aw-card .dl {
+  position: absolute;
+  right: 20px;
+  bottom: 18px;
+  width: 28px;
+  height: 28px;
+}
+.aw-card .dl svg {
+  width: 28px;
+  height: 28px;
+  stroke-width: 1.6;
+}
+.aw-card .dl:hover svg {
+  animation: bob 0.8s ease infinite;
+}
+@keyframes bob {
+  50% {
+    transform: translateY(4px);
+  }
+}
+
+@media (max-width: 1000px) {
+  .aw-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+@media (max-width: 600px) {
+  .aw-grid {
+    grid-template-columns: 1fr;
+  }
+}

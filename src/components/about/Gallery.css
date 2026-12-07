@@ -1,0 +1,95 @@
+.ab-gal {
+  background: linear-gradient(180deg, #2b43b0, #2a3ea3);
+  color: #fff;
+  padding: clamp(60px, 7vw, 90px) 0 0;
+}
+.ab-gsub {
+  margin-top: 8px;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+.ab-gal .ab-lead {
+  max-width: none;
+  color: #dfe5ff;
+}
+.ab-gwrap {
+  position: relative;
+  margin-top: 36px;
+}
+.ab-gstrip {
+  position: relative;
+  display: flex;
+  overflow-x: auto;
+  scrollbar-width: none;
+  scroll-snap-type: x mandatory;
+  cursor: grab;
+}
+.ab-gstrip::-webkit-scrollbar {
+  display: none;
+}
+.ab-gstrip.drag {
+  cursor: grabbing;
+  scroll-snap-type: none;
+}
+/* each image owns its label */
+.ab-gal .ab-gitem {
+  position: relative;
+  flex: 0 0 20%;
+  height: clamp(280px, 30vw, 430px);
+  scroll-snap-align: start;
+  overflow: hidden;
+}
+.ab-gal .ab-gitem::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: linear-gradient(0deg, rgba(10, 20, 70, 0.9) 0, transparent 38%);
+}
+.ab-gitem img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 1s cubic-bezier(0.22, 0.61, 0.36, 1);
+}
+.ab-gitem:hover img {
+  transform: scale(1.07);
+}
+.ab-gcap {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 2;
+  padding: 14px 8px;
+  text-align: center;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  color: #fff;
+  border-bottom: 4px solid transparent;
+  transition:
+    border-color 0.4s ease,
+    background 0.4s ease;
+}
+.ab-gal .ab-gitem.on .ab-gcap {
+  border-color: #e0312d;
+  background: rgba(255, 255, 255, 0.06);
+}
+
+/* the original breakpoint rules were overridden by `.ab-gal .ab-gitem`; matching its specificity so they apply */
+@media (max-width: 1000px) {
+  .ab-gal .ab-gitem {
+    flex-basis: 34%;
+  }
+}
+@media (max-width: 600px) {
+  .ab-gal .ab-gitem {
+    flex-basis: 60%;
+  }
+  .ab-gcap {
+    font-size: 10px;
+    letter-spacing: 1px;
+  }
+}

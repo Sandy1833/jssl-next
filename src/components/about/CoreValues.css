@@ -1,0 +1,40 @@
+.ab-core {
+  background: #e7eefc;
+  padding: clamp(60px, 8vw, 110px) 0;
+}
+.ab-core .wrap {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+.ab-core h2 {
+  color: #2b3fa5;
+}
+.ab-vals {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(100px, 150px));
+  gap: 28px;
+  text-align: center;
+}
+.ab-val img {
+  width: 40%;
+  transition: transform 0.4s cubic-bezier(0.22, 0.61, 0.36, 1);
+}
+.ab-val:hover img {
+  transform: translateY(-6px) scale(1.08);
+}
+.ab-val span {
+  display: block;
+  margin-top: 10px;
+  font-size: 14px;
+  line-height: 1.3;
+  color: #333;
+}
+
+@media (max-width: 600px) {
+  .ab-vals {
+    grid-template-columns: 1fr 1fr;
+  }
+}

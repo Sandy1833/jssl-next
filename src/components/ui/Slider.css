@@ -1,0 +1,32 @@
+/* generic slider */
+.ab-slider {
+  --per: 5;
+  --gap: 0px;
+  overflow: hidden;
+}
+.ab-track {
+  display: flex;
+  gap: var(--gap);
+  /* move by one item (item width + gap) per step; --idx is set from React */
+  transform: translateX(
+    calc(var(--idx, 0) * -1 * ((100% - (var(--per) - 1) * var(--gap)) / var(--per) + var(--gap)))
+  );
+  transition: transform 0.8s cubic-bezier(0.22, 0.61, 0.36, 1);
+  will-change: transform;
+  touch-action: pan-y;
+  user-select: none;
+}
+.ab-track > * {
+  flex: 0 0 calc((100% - (var(--per) - 1) * var(--gap)) / var(--per));
+}
+
+@media (max-width: 1000px) {
+  .ab-slider {
+    --per: 3;
+  }
+}
+@media (max-width: 600px) {
+  .ab-slider {
+    --per: 2;
+  }
+}

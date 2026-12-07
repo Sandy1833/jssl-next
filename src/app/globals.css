@@ -96,3 +96,105 @@ svg {
   line-height: 1.5;
   margin-top: 25px;
 }
+
+/* ===== Shared buttons (used on several pages) ===== */
+
+/* round outline arrow button (carousels / sliders) */
+.circ {
+  width: 28px;
+  height: 28px;
+  border: 1.5px solid var(--blue);
+  border-radius: 50%;
+  color: var(--blue);
+  display: grid;
+  place-items: center;
+  transition: 0.2s;
+}
+.circ:hover:not(:disabled) {
+  background: var(--blue);
+  color: #fff;
+}
+.circ:disabled {
+  opacity: 0.3;
+  cursor: default;
+  pointer-events: none;
+}
+.circ svg {
+  width: 18px;
+}
+
+/* pill call-to-action link */
+.pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 30px;
+  margin-top: 30px;
+  padding: 3px 3px 3px 14px;
+  border: 1.5px solid #1ea0e6;
+  border-radius: 30px;
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 0.5px;
+  color: #4fb6f0;
+  transition: 0.3s;
+}
+.pill i {
+  width: 26px;
+  height: 26px;
+  background: #fff;
+  color: var(--navy);
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+}
+.pill i svg {
+  width: 16px;
+  stroke-width: 2.2;
+}
+.pill:hover {
+  background: #1ea0e6;
+  color: #fff;
+}
+/* dark variant (for light backgrounds) */
+.pill.dark {
+  color: #2b3fa5;
+  border-color: #2b3fa5;
+}
+.pill.dark i {
+  background: #2b3fa5;
+  color: #fff;
+}
+.pill.dark:hover {
+  background: #2b3fa5;
+  color: #fff;
+}
+.pill.dark:hover i {
+  background: #fff;
+  color: #2b3fa5;
+}
+
+/* ===== About-page typography shared by several sections ===== */
+.ab-h2 {
+  font-size: clamp(30px, 3.3vw, 44px);
+  font-weight: 500;
+  line-height: 1.15;
+  letter-spacing: -0.2px;
+}
+.ab-teal {
+  color: #27c3e8;
+  font-size: 14px;
+  letter-spacing: 0.6px;
+  text-transform: uppercase;
+  margin-top: 18px;
+}
+.ab-lead {
+  font-size: 16px;
+  line-height: 1.6;
+  font-weight: 400;
+  margin-top: 14px;
+  max-width: 360px;
+}
+.ab-lead.dark {
+  color: #555;
+  max-width: none;
+}
