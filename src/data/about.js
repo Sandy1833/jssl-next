@@ -41,6 +41,7 @@ export const valueProps = [
   { image: `${IMG}/value-prop/carpet-area.jpg`, title: 'Design Flexibility' },
   { image: `${IMG}/value-prop/lighter-foundations.jpg`, title: 'Sustainable & Recyclable' },
   { image: `${IMG}/value-prop/spans.jpg`, title: 'Quality & Precision' },
+  { image: `${IMG}/value-prop/spans.jpg`, title: 'Quality & Precision' },
 ];
 
 export const team = [
