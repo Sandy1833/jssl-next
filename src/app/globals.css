@@ -1,0 +1,98 @@
+/* ===== Base / shared styles (used on every page) ===== */
+:root {
+  --navy: #0a1647;
+  --blue: #2c3ea3;
+  --blue2: #2b45b0;
+  --ink: #555;
+  --w: 1200px;
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+html {
+  scroll-behavior: smooth;
+}
+body {
+  font-family: var(--font-roboto), 'Roboto', sans-serif;
+  color: #333;
+  background: #fff;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+a {
+  text-decoration: none;
+  color: inherit;
+}
+button {
+  font: inherit;
+  background: none;
+  border: 0;
+  cursor: pointer;
+  color: inherit;
+}
+svg {
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.6;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.wrap {
+  width: min(var(--w), 100% - 48px);
+  margin-inline: auto;
+}
+/* background image helper: style={{ '--bg': "url('/images/x.jpg')" }} */
+[style*='--bg'] {
+  background-image: var(--bg);
+  background-size: cover;
+  background-position: center;
+}
+
+/* shared small label (expertise banner + impact heading) */
+.tag {
+  font-size: 15px;
+  letter-spacing: 4px;
+  font-weight: 400;
+  color: #cfd6f5;
+}
+
+/* ===== Shared hero base (home hero + inner-page heroes) =====
+   The Header is absolutely positioned over the top of the hero,
+   so the hero reserves space for it with padding-top. */
+.hero {
+  position: relative;
+  min-height: min(850px, 100vh);
+  display: flex;
+  flex-direction: column;
+  color: #fff;
+  padding-top: 160px;
+}
+.hero::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    180deg,
+    rgba(255, 255, 255, 0.35) 0%,
+    rgba(255, 255, 255, 0) 30%,
+    rgba(6, 15, 51, 0) 50%,
+    rgba(4, 12, 43, 0.92) 78%,
+    #020820 100%
+  );
+}
+.hero > * {
+  position: relative;
+}
+
+/* inner-page hero (from your original CSS) */
+.ab-hero .banner-head {
+  color: #fff;
+}
+.ab-hero .banner-p {
+  color: #fff;
+  width: 70%;
+  line-height: 1.5;
+  margin-top: 25px;
+}

@@ -1,0 +1,58 @@
+.cta {
+  position: relative;
+  color: #fff;
+  padding: 90px 0 80px;
+}
+.cta::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: rgba(35, 55, 160, 0.88);
+}
+.cta .wrap {
+  position: relative;
+}
+.cta h3 {
+  font-size: 16px;
+  font-weight: 700;
+  letter-spacing: 0.3px;
+}
+.cta p {
+  margin-top: 10px;
+  font-size: 15px;
+  font-weight: 400;
+  font-style: italic;
+  line-height: 1.5;
+  color: #dfe5ff;
+}
+.pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 30px;
+  margin-top: 30px;
+  padding: 3px 3px 3px 14px;
+  border: 1.5px solid #1ea0e6;
+  border-radius: 30px;
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 0.5px;
+  color: #4fb6f0;
+  transition: 0.3s;
+}
+.pill i {
+  width: 26px;
+  height: 26px;
+  background: #fff;
+  color: var(--navy);
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+}
+.pill i svg {
+  width: 16px;
+  stroke-width: 2.2;
+}
+.pill:hover {
+  background: #1ea0e6;
+  color: #fff;
+}
