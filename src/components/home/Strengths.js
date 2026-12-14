@@ -14,7 +14,9 @@ export default function Strengths() {
           Established in 2009, JSW Severfield Structures Limited brings together the manufacturing strength of
           JSW Steel and the structural steel expertise of Severfield. JSSL provides integrated design,
           fabrication and erection solutions across commercial, residential, industrial, infrastructure and data
-          centre projects.
+          centre projects.<br/>
+          From ambitious buildings to complex industrial facilities,
+discover what we bring to life.
         </Reveal>
       </div>
     </section>

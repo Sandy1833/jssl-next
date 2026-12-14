@@ -81,7 +81,7 @@ export const csrItems = [
   { icon: `${IMG}/csr/education.png`, label: 'Education' },
   { icon: `${IMG}/csr/vocational.png`, label: 'Vocational\nDevelopment' },
   { icon: `${IMG}/csr/healthcare.png`, label: 'Healthcare' },
-  { icon: `${IMG}/csr/clean-water.png`, label: 'Clean water' },
+  { icon: `${IMG}/csr/clean-water.png`, label: 'Clean Water' },
   { icon: `${IMG}/csr/sanitation.png`, label: 'Sanitation' },
   { icon: `${IMG}/csr/sport.png`, label: 'Sport' },
 ];
